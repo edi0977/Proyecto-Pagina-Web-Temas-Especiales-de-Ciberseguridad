@@ -1,0 +1,4 @@
+node_modules/
+documentacion_render/
+npm-debug.log*
+*.log
